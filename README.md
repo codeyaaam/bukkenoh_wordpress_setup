@@ -14,7 +14,7 @@ http://localhost/phpmyadmin/ <br>
 http://new.cloverhouse.co.jp.test/modelhouse/wp-admin/
 
 ## Instructions
-1. Visit the page from the notepm provided and follow step number 2.
+1. Visit the page from the notePM provided and follow step number 2.
 2. (This is optional) If you don't have any idea how to import a database, you can follow step 3.
    ```
     Additional Instructions based on the example.
@@ -51,14 +51,14 @@ http://new.cloverhouse.co.jp.test/modelhouse/wp-admin/
     IncludeOptional "C:/laragon/etc/apache2/sites-enabled/*.conf"
     That’s where your virtual host configs are loaded from — we’ll check phpMyAdmin’s config next.
     
-    2️⃣ Check phpMyAdmin folder and permissions
+    2️⃣ Check the phpMyAdmin folder and permissions
     Make sure phpMyAdmin actually exists here:
     C:\laragon\etc\apps\phpMyAdmin
     If it doesn’t, open Laragon → Menu → Tools → Quick add → phpMyAdmin
     
     and Laragon will install it automatically.
     
-    3️⃣ Create or check Apache config for phpMyAdmin
+    3️⃣ Create or check the Apache config for phpMyAdmin
     Sometimes Laragon doesn’t create the alias automatically.
     
     Open this file (or create it if missing):
