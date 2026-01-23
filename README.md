@@ -20,7 +20,7 @@ http://new.cloverhouse.co.jp.test/modelhouse/wp-admin/
     Additional Instructions based on the example.
    1️⃣ Ask for the ".sql.gz" file from your manager or administrator.
    2️⃣ Import the file into the database you created in phpMyAdmin.
-   3️⃣ Edit the following in your database:
+      Edit the following in your database:
    
       define('WP_HOME', 'http://new.cloverhouse.co.jp.test/modelhouse');
       define('WP_SITEURL', 'http://new.cloverhouse.co.jp.test/modelhouse');
@@ -28,6 +28,13 @@ http://new.cloverhouse.co.jp.test/modelhouse/wp-admin/
       servmask_prefix_capabilities
       servmask_prefix_user_level
       $table_prefix = 'servmask_prefix_';
+
+   3️⃣ To log in with WP Staging and WP Local, you need a username and a password provided by your
+       administrator or in the production environment.
+       Example:
+       http://staging.cloverhouse.co.jp/modelhouse/wp-admin/
+       ユーザー名：u-cloverhouse.co.jp
+       パスワード：jEHjRaKeL7On3*NfrQT#O^pm
    
    ```
 3. If you have an error with your Laragon, please see this.
